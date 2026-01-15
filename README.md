@@ -1,6 +1,6 @@
 # Sine Matrix Descriptor and Its Derivatives
 
-The **sine matrix** is a machine learning descriptor used in the field of
+The **sine matrix**[[1]](#1) is a machine learning descriptor used in the field of
 **computational chemistry** to predict molecular properties such as
 **forces**, **energies**, and other observables of atomic systems.
 
@@ -83,6 +83,10 @@ derivative.
 Computed the derivative of an element of the sine matrix \( M_{ij} \) with respect to the coordinates \( R_{i} \) and \( R_{j} \) using pytorch.autograd and compared it with the results computed using the analytical formulas. 
 The results match. 
 
+---
+## References
+<a id="1">[1]</a> 
+https://singroup.github.io/dscribe/latest/tutorials/descriptors/sine_matrix.html.<br/>
 
 <!--
 ## Requirements
