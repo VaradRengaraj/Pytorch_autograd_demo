@@ -5,7 +5,7 @@ The **sine matrix** is a machine learning descriptor used in the field of
 **forces**, **energies**, and other observables of atomic systems.
 
 The matrix is usually generated from:
-- Atomic coordinates of shape \( N \times 3 \)
+- Atomic coordinates of shape \( N x 3 \)
 - Atomic charges
 - Periodic boundary box (lattice) information
 
@@ -20,8 +20,7 @@ A sine matrix element \( M_{ij} \) is defined as follows:
 where:
 - \( Z_i \) and \( Z_j \) are atomic numbers
 - \( R_i \) and \( R_j \) are atomic position vectors
-- \( r_c \) is the cutoff radius
-- \( \phi_{ij} \) is the sine-based interaction term
+- \( B \) is the matrix formed by crystal lattice vectors
 
 ---
 <!--
@@ -66,19 +65,26 @@ where:
 ---
 -->
 
-## Project Description
+## Description
 
 In this small demo project, the derivative of a sine matrix element with respect
 to atomic coordinates is computed using:
 
 - **PyTorch Autograd**
-- A **direct analytical implementation**
+- A **direct analytical implementation** (as described by the formula above)
 
 The two results are compared to validate the correctness of the analytical
 derivative.
 
 ---
 
+## Result
+
+Computed the derivative of an element of the sine matrix \( M_{ij} \) with respect to the coordinates \( R_{i} \) and \( R_{j} \) using pytorch.autograd and compared it with the results computed using the analytical formulas. 
+The results match. 
+
+
+<!--
 ## Requirements
 
 - Python
@@ -92,4 +98,4 @@ This project serves as:
 - A validation of analytical gradients for sine matrix descriptors
 - A reference implementation for periodic descriptors in molecular machine
 learning
-
+-->
